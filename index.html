@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BritishScore | IELTS TOEFL ITEP Skor Garantili Hazırlık</title>
+    <meta name="description" content="British Score ile IELTS, TOEFL ve ITEP için birebir online dersler. Ücretsiz seviye ölçümü, video kayıtlı Zoom dersleri ve kişiselleştirilmiş program.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom CSS for animations and additional styles -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .animate-pulse-custom {
+            animation: pulse-custom 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        @keyframes pulse-custom {
+            0%, 100% {
+                opacity: 0.2;
+            }
+            50% {
+                opacity: 0.4;
+            }
+        }
+        
+        .hover-scale {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-scale:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #22d3ee, #06b6d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.5s ease;
+        }
+        
+        .card-hover:hover {
+            background-color: rgba(51, 65, 85, 0.7);
+            transform: scale(1.05);
+        }
+        
+        .icon-hover {
+            transition: transform 0.3s ease;
+        }
+        
+        .card-hover:hover .icon-hover {
+            transform: scale(1.1);
+        }
+        
+        .btn-gradient {
+            background: linear-gradient(135deg, #06b6d4, #0891b2);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-gradient:hover {
+            background: linear-gradient(135deg, #0891b2, #0e7490);
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(6, 182, 212, 0.3);
+        }
+        
+        .logo-pulse {
+            position: relative;
+        }
+        
+        .logo-pulse::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 50%;
+            background: #22d3ee;
+            opacity: 0.2;
+            animation: pulse-ring 2s infinite;
+        }
+        
+        @keyframes pulse-ring {
+            0% {
+                transform: scale(1);
+                opacity: 0.2;
+            }
+            100% {
+                transform: scale(1.1);
+                opacity: 0;
+            }
+        }
+        
+        .section-divider {
+            width: 96px;
+            height: 4px;
+            background: linear-gradient(135deg, #22d3ee, #06b6d4);
+            margin: 0 auto 24px;
+        }
+        
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white smooth-scroll">
+    
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center px-4 py-20">
+        <!-- Background gradient overlay -->
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900"></div>
+        
+        <!-- Content -->
+        <div class="relative z-10 text-center max-w-4xl mx-auto">
+            <!-- Logo -->
+            <div class="mb-8">
+                <div class="w-32 h-32 mx-auto mb-6 relative logo-pulse">
+                    <div class="w-full h-full rounded-full bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center shadow-2xl">
+                        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center">
+                            <div class="w-12 h-12 bg-cyan-500 rounded-full flex items-center justify-center">
+                                <span class="text-white font-bold text-xl">BS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h1 class="text-5xl font-bold gradient-text mb-2">BritishScore</h1>
+                <p class="text-gray-300 text-lg">Skor Garantili Profesyonel Hazırlık</p>
+            </div>
+
+            <!-- Exam Types -->
+            <div class="mb-12">
+                <h2 class="text-4xl font-bold gradient-text mb-8">
+                    IELTS • TOEFL • ITEP
+                </h2>
+                
+                <div class="flex flex-wrap justify-center gap-6 mb-8">
+                    <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm hover-scale rounded-lg">
+                        <div class="p-6 text-center">
+                            <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-red-500 flex items-center justify-center">
+                                <span class="font-bold text-lg text-white">IELTS</span>
+                            </div>
+                            <h3 class="text-white font-semibold">IELTS</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm hover-scale rounded-lg">
+                        <div class="p-6 text-center">
+                            <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-orange-500 flex items-center justify-center">
+                                <span class="font-bold text-lg text-white">TOEFL</span>
+                            </div>
+                            <h3 class="text-white font-semibold">TOEFL</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm hover-scale rounded-lg">
+                        <div class="p-6 text-center">
+                            <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-cyan-500 flex items-center justify-center">
+                                <span class="font-bold text-lg text-white">ITEP</span>
+                            </div>
+                            <h3 class="text-white font-semibold">ITEP</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="space-y-6">
+                <p class="text-cyan-400 text-lg font-medium">
+                    Resmi Sınav Gözetmenleriyle Hedeflediğiniz Puanı Alın
+                </p>
+                
+                <button onclick="openWhatsApp()" class="btn-gradient text-white px-8 py-4 text-lg font-semibold rounded-full shadow-lg">
+                    📱 WhatsApp'tan Hemen Bilgi Al
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Advantages -->
+    <section class="py-20 px-4 bg-slate-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Program Avantajları</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Video Kayıtlı Seviye Ölçüm -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg">
+                    <div class="p-8 text-center space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-2xl bg-cyan-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-4xl">📹</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-cyan-400">Video Kayıtlı Seviye Ölçüm</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Ücretsiz ve detaylı seviye tespiti ile başlangıç noktanızı belirliyoruz.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kişiye Özel Program -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg">
+                    <div class="p-8 text-center space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-2xl bg-blue-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-4xl">👤</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-blue-400">Kişiye Özel Program</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Hedef skorunuza uygun özel eğitim planı oluşturuyoruz.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- İnteraktif Dersler -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg">
+                    <div class="p-8 text-center space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-2xl bg-green-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-4xl">👥</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-green-400">İnteraktif Dersler</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Haftada 2 gün canlı ve interaktif derslerle çalışıyoruz.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Günlük Geri Bildirim -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg">
+                    <div class="p-8 text-center space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-2xl bg-yellow-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-4xl">💬</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-yellow-400">Günlük Geri Bildirim</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Her gün puanlama ve detaylı geri bildirim sağlıyoruz.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Oxford Materyalleri -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg">
+                    <div class="p-8 text-center space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-2xl bg-purple-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-4xl">📚</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-purple-400">Oxford Materyalleri</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Oxford University lisanslı program ile çalışıyoruz.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Native Desteği -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg">
+                    <div class="p-8 text-center space-y-6">
+                        <div class="w-20 h-20 mx-auto rounded-2xl bg-orange-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-4xl">🌐</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-orange-400">Native Desteği</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            İngiliz eğitmenlerle yazışmalı çalışma ve speaking pratiği.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-20 px-4 bg-gradient-to-br from-slate-800 to-slate-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold gradient-text mb-4">Nasıl Çalışıyoruz?</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-300 text-lg max-w-2xl mx-auto">
+                    Başarıya giden yolda size rehberlik edecek 5 adımlık sürecimiz
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-slate-800/70 border-2 border-cyan-400/30 backdrop-blur-sm card-hover rounded-lg relative overflow-hidden">
+                    <div class="absolute top-4 right-4 w-12 h-12 rounded-full bg-cyan-400/10 flex items-center justify-center">
+                        <span class="text-2xl font-bold text-cyan-400">1</span>
+                    </div>
+                    <div class="p-6 pt-8 space-y-4">
+                        <div class="w-16 h-16 rounded-2xl bg-cyan-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">📝</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-cyan-400">Başvuru Yap</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Seviyeni, hedef testini (IELTS, TOEFL, ITEP) ve puanını belirterek başvur.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-slate-800/70 border-2 border-blue-400/30 backdrop-blur-sm card-hover rounded-lg relative overflow-hidden">
+                    <div class="absolute top-4 right-4 w-12 h-12 rounded-full bg-blue-400/10 flex items-center justify-center">
+                        <span class="text-2xl font-bold text-blue-400">2</span>
+                    </div>
+                    <div class="p-6 pt-8 space-y-4">
+                        <div class="w-16 h-16 rounded-2xl bg-blue-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">📅</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-400">Randevu Al</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Video kayıtlı ölçüm testi için ücretsiz randevu verilir.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-slate-800/70 border-2 border-green-400/30 backdrop-blur-sm card-hover rounded-lg relative overflow-hidden">
+                    <div class="absolute top-4 right-4 w-12 h-12 rounded-full bg-green-400/10 flex items-center justify-center">
+                        <span class="text-2xl font-bold text-green-400">3</span>
+                    </div>
+                    <div class="p-6 pt-8 space-y-4">
+                        <div class="w-16 h-16 rounded-2xl bg-green-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">📹</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-green-400">Test ve Raporlama</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Test video kaydıyla yapılır, seviyen ayrıntılı olarak raporlanır.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-slate-800/70 border-2 border-purple-400/30 backdrop-blur-sm card-hover rounded-lg relative overflow-hidden">
+                    <div class="absolute top-4 right-4 w-12 h-12 rounded-full bg-purple-400/10 flex items-center justify-center">
+                        <span class="text-2xl font-bold text-purple-400">4</span>
+                    </div>
+                    <div class="p-6 pt-8 space-y-4">
+                        <div class="w-16 h-16 rounded-2xl bg-purple-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">📊</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-purple-400">Program Planı</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Seviyene uygun tüm dersler ve içerik net bir program hâlinde hazırlanır.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="bg-slate-800/70 border-2 border-yellow-400/30 backdrop-blur-sm card-hover rounded-lg relative overflow-hidden">
+                    <div class="absolute top-4 right-4 w-12 h-12 rounded-full bg-yellow-400/10 flex items-center justify-center">
+                        <span class="text-2xl font-bold text-yellow-400">5</span>
+                    </div>
+                    <div class="p-6 pt-8 space-y-4">
+                        <div class="w-16 h-16 rounded-2xl bg-yellow-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">💰</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-yellow-400">Süre ve Bütçe</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Program süresi, günleri ve bütçesi net olarak belirlenir.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Study Methods -->
+    <section class="py-20 px-4 bg-slate-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Çalışma Düzenimiz</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-300 text-lg max-w-3xl mx-auto">
+                    Kapsamlı ve sistematik çalışma metodumuzla hedef puanınıza ulaşın
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Ana Dersler -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg h-full">
+                    <div class="p-6 space-y-4 h-full flex flex-col">
+                        <div class="w-16 h-16 rounded-2xl bg-cyan-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">💻</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-cyan-400">Ana Dersler</h3>
+                        <p class="text-gray-300 leading-relaxed flex-grow">
+                            Haftanın 2 günü, tamamı kayıt altında ve daha sonra seyredebileceğiniz, her biri 60 dakikalık interaktif dersler.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Günlük Ödev Takibi -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg h-full">
+                    <div class="p-6 space-y-4 h-full flex flex-col">
+                        <div class="w-16 h-16 rounded-2xl bg-green-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">✅</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-green-400">Günlük Ödev Takibi</h3>
+                        <p class="text-gray-300 leading-relaxed flex-grow">
+                            Ders dışındaki 3 gün, her gün tamamladığınız ödevlerin değerlendirilmesi, düzeltilmesi ve kişiye özel geri bildirim.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TOEFL/ITEP Konuşma Pratiği -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg h-full">
+                    <div class="p-6 space-y-4 h-full flex flex-col">
+                        <div class="w-16 h-16 rounded-2xl bg-red-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">🎤</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-red-400">TOEFL/ITEP Konuşma Pratiği</h3>
+                        <p class="text-gray-300 leading-relaxed flex-grow">
+                            Her gün 1 dakikalık konuşma kaydınızın yazıya dökülmesi, hata analizi ve iyileştirme önerileri.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- IELTS Speaking Gelişimi -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg h-full">
+                    <div class="p-6 space-y-4 h-full flex flex-col">
+                        <div class="w-16 h-16 rounded-2xl bg-blue-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">🗣️</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-blue-400">IELTS Speaking Gelişimi</h3>
+                        <p class="text-gray-300 leading-relaxed flex-grow">
+                            Ders dışındaki günlerde 09.00-18.00 arası 10-15 dakikalık canlı speaking pratikleri ve IELTS ölçeğinde diyaloglar.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Mektup Arkadaşlığı -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg h-full">
+                    <div class="p-6 space-y-4 h-full flex flex-col">
+                        <div class="w-16 h-16 rounded-2xl bg-purple-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">✉️</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-purple-400">Mektup Arkadaşlığı</h3>
+                        <p class="text-gray-300 leading-relaxed flex-grow">
+                            Haftada 2 gün Londra'da yerleşik İngilizlerle yazışma aktiviteleri ve güncel konular üzerine tartışmalar.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Native Speaking Oturumları -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg h-full">
+                    <div class="p-6 space-y-4 h-full flex flex-col">
+                        <div class="w-16 h-16 rounded-2xl bg-orange-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">👥</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-orange-400">Native Speaking Oturumları</h3>
+                        <p class="text-gray-300 leading-relaxed flex-grow">
+                            Her 15 günde 1 Amerikalı ve İngiliz native öğretmenlerle 30 dakikalık role-play aktiviteleri ve gerçek hayat diyalogları.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interactive Programlar -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm card-hover rounded-lg h-full">
+                    <div class="p-6 space-y-4 h-full flex flex-col">
+                        <div class="w-16 h-16 rounded-2xl bg-yellow-400/10 flex items-center justify-center icon-hover">
+                            <span class="text-3xl">⏰</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-yellow-400">Interactive Programlar</h3>
+                        <p class="text-gray-300 leading-relaxed flex-grow">
+                            Günlük 40 dakikalık dinleme, yazma ve okuma çalışmaları ile her Cuma program takip raporlaması.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Profile -->
+    <section class="py-20 px-4 bg-gradient-to-br from-slate-800 to-slate-900">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-slate-800/70 border border-slate-700 backdrop-blur-sm rounded-lg overflow-hidden">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-cyan-400/5 to-blue-400/5"></div>
+                    
+                    <div class="relative p-8 md:p-12">
+                        <div class="grid md:grid-cols-2 gap-8 items-center">
+                            <!-- Profile Image -->
+                            <div class="text-center md:text-left">
+                                <div class="relative inline-block">
+                                    <div class="w-48 h-48 mx-auto md:mx-0 rounded-2xl overflow-hidden shadow-2xl">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" 
+                                             alt="Murat Serdar" class="w-full h-full object-cover">
+                                    </div>
+                                    <div class="absolute -bottom-4 -right-4 w-16 h-16 bg-gradient-to-br from-cyan-400 to-cyan-600 rounded-full flex items-center justify-center shadow-xl">
+                                        <span class="text-3xl">🏆</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Profile Info -->
+                            <div class="space-y-6">
+                                <div>
+                                    <h3 class="text-3xl font-bold text-white mb-2">Murat Serdar</h3>
+                                    <p class="text-cyan-400 text-lg font-medium mb-1">İngilizce Öğretmeni / Test ve Değerlendirme Uzmanı</p>
+                                    <div class="flex items-center text-gray-300 mb-4">
+                                        <span class="mr-2">📍</span>
+                                        <span>METU Teknokent, Ankara</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Credentials -->
+                                <div>
+                                    <h4 class="text-white font-semibold mb-3 flex items-center">
+                                        <span class="mr-2">🛡️</span> Sertifikalar ve Yetkinlikler
+                                    </h4>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="bg-slate-700/50 text-gray-300 px-3 py-1 rounded-full text-sm">METU Teknokent RD Dept. Ankara</span>
+                                        <span class="bg-slate-700/50 text-gray-300 px-3 py-1 rounded-full text-sm">British Council Gözetmeni</span>
+                                        <span class="bg-slate-700/50 text-gray-300 px-3 py-1 rounded-full text-sm">IELTS UKVI Denetmeni</span>
+                                        <span class="bg-slate-700/50 text-gray-300 px-3 py-1 rounded-full text-sm">TOEFL ETS Lisanslı</span>
+                                        <span class="bg-slate-700/50 text-gray-300 px-3 py-1 rounded-full text-sm">OET Uzmanı</span>
+                                        <span class="bg-slate-700/50 text-gray-300 px-3 py-1 rounded-full text-sm">ITEP Gözetmeni</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Quote -->
+                                <div class="bg-slate-700/30 rounded-lg p-6 border-l-4 border-cyan-400">
+                                    <blockquote class="text-white text-lg italic leading-relaxed">
+                                        "Planladığım çalışma programına uymanız halinde, skor sözü veriyorum."
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- CTA Button -->
+                        <div class="text-center mt-12">
+                            <h4 class="text-2xl font-bold gradient-text mb-6">Skor Garantisi Hakkında Bilgi Alın</h4>
+                            <button onclick="openWhatsApp()" class="btn-gradient text-white px-8 py-4 text-lg font-semibold rounded-full shadow-lg">
+                                📱 WhatsApp'tan İletişime Geç
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-16 px-4 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Company Info -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm rounded-lg">
+                    <div class="p-6">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center">
+                                <span class="text-white font-bold text-lg">BS</span>
+                            </div>
+                            <h3 class="text-2xl font-bold gradient-text">BritishScore</h3>
+                        </div>
+                        <p class="text-gray-300 mb-4">
+                            IELTS, TOEFL ve ITEP sınavlarında başarıya ulaşmanız için skor garantili profesyonel hazırlık programları sunuyoruz.
+                        </p>
+                        <button onclick="openWhatsApp()" class="btn-gradient text-white px-4 py-2 rounded-full text-sm">
+                            📱 Hemen Başla
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm rounded-lg">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-6">İletişim Bilgileri</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-lg bg-cyan-400/10 flex items-center justify-center">
+                                    <span class="text-cyan-400">📞</span>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Telefon</p>
+                                    <a href="tel:+905523862323" class="text-white hover:text-cyan-400 transition-colors">
+                                        +90 552 386 23 23
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-lg bg-cyan-400/10 flex items-center justify-center">
+                                    <span class="text-cyan-400">📱</span>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">WhatsApp</p>
+                                    <a href="https://wa.me/905523862323" target="_blank" class="text-white hover:text-cyan-400 transition-colors">
+                                        Hemen Mesaj Gönder
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-lg bg-cyan-400/10 flex items-center justify-center">
+                                    <span class="text-cyan-400">✉️</span>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">E-posta</p>
+                                    <a href="mailto:info@britishscore.online" class="text-white hover:text-cyan-400 transition-colors">
+                                        info@britishscore.online
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-lg bg-cyan-400/10 flex items-center justify-center">
+                                    <span class="text-cyan-400">📍</span>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Adres</p>
+                                    <p class="text-white">METU Teknokent, Ankara</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Working Hours -->
+                <div class="bg-slate-800/50 border border-slate-700 backdrop-blur-sm rounded-lg">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center">
+                            <span class="mr-2 text-cyan-400">⏰</span> Çalışma Saatleri
+                        </h3>
+                        <div class="space-y-3">
+                            <p class="text-gray-300 flex justify-between">
+                                <span>Pazartesi - Cuma:</span>
+                                <span class="text-white">09:00 - 18:00</span>
+                            </p>
+                            <p class="text-gray-300 flex justify-between">
+                                <span>Cumartesi:</span>
+                                <span class="text-white">10:00 - 16:00</span>
+                            </p>
+                            <p class="text-gray-300 flex justify-between">
+                                <span>Pazar:</span>
+                                <span class="text-white">Kapalı</span>
+                            </p>
+                        </div>
+                        <div class="mt-6 p-4 bg-cyan-400/10 rounded-lg border border-cyan-400/20">
+                            <p class="text-cyan-400 text-sm font-medium">
+                                💡 Ücretsiz seviye ölçümü için randevu alabilirsiniz
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-slate-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                    <p class="text-gray-400 text-center md:text-left">
+                        © 2025 BritishScore. Tüm hakları saklıdır.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Gizlilik Politikası</a>
+                        <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Kullanım Şartları</a>
+                        <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Sıkça Sorulan Sorular</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // WhatsApp contact function
+        function openWhatsApp() {
+            window.open('https://wa.me/905523862323?text=Merhaba, IELTS/TOEFL/ITEP hazırlık programlarınız hakkında bilgi almak istiyorum.', '_blank');
+        }
+
+        // Smooth scroll for internal links
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add smooth scroll behavior
+            document.documentElement.style.scrollBehavior = 'smooth';
+            
+            // Add intersection observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all sections for fade-in animation
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(section);
+            });
+            
+            // Initialize first section as visible
+            if (sections.length > 0) {
+                sections[0].style.opacity = '1';
+                sections[0].style.transform = 'translateY(0)';
+            }
+        });
+
+        // Add click tracking for analytics (optional)
+        function trackClick(element) {
+            console.log('Clicked:', element);
+            // Add your analytics tracking code here
+        }
+
+        // Add hover effects for better interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
